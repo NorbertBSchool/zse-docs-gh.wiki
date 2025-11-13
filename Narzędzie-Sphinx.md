@@ -19,5 +19,6 @@ python3 -m pip install sphinx
 `sphinx-build -b html katalogKlas mojaDokumentacja
 Wynik`
 
+## Wynik
 > [!IMPORTANT]
 > Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
