@@ -9,4 +9,4 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez społeczno
 
 ## Wynik
 > [!IMPORTANT]
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+> <img width="345" height="124" alt="phpdoc" src="https://github.com/user-attachments/assets/fa57ecc0-805f-49e8-a34f-f00b3f093c05" />
