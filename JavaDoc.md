@@ -13,4 +13,4 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
 ## Wynik
 > [!IMPORTANT]
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+> <img width="348" height="138" alt="javadoc" src="https://github.com/user-attachments/assets/548fbafe-8965-4015-8c82-6dc9dff88213" />
