@@ -27,4 +27,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 
 ## Wynik
 > [!IMPORTANT]
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+> <img width="242" height="132" alt="pydoc" src="https://github.com/user-attachments/assets/5056bb7b-e3d0-4691-9de6-3b0f8912d294" />
