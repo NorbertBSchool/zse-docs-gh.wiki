@@ -22,4 +22,4 @@ Wynik`
 
 ## Wynik
 > [!IMPORTANT]
-> Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze
+> <img width="435" height="145" alt="sphinx" src="https://github.com/user-attachments/assets/4d902a61-66f5-4cbc-b65e-ee518de6f26c" />
